@@ -221,6 +221,6 @@
 
 <div align="center">
 
-<sub>PEYT-Studio · Type Everything · Since 2026.07</sub>
+<sub>PEYT-Studio · Type Everything · Since 2026.07 · Last updated 2026.08</sub>
 
 </div>
